@@ -1,4 +1,6 @@
 ## Changelog:
+
+- 2017-09-19 Object Copy not appends a number to the copy if a copy already exists.
 - 2017-09-19 Re-skinned Authoring interface.
 - 2017-09-11 Added simple constraint system.
 - 2017-09-07 Added animation pause.
