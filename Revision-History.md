@@ -1,4 +1,5 @@
 ## Changelog:
+- 2017-09-19 Re-skinned Authoring interface.
 - 2017-09-11 Added simple constraint system.
 - 2017-09-07 Added animation pause.
 - 2017-09-07 Added blend modes to image objects.
