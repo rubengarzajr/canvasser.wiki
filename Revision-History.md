@@ -20,7 +20,7 @@
 - 2017-08-03 Only one particle of a type can exist at a time and animations will override old one.
 - 2017-08-03 Renamed testp to Interactive in UI and hide actions if object not interactive.
 - 2017-08-03 Added "flow" particle emission type.  Burst now emits all particles at once.
-- 2017-08-03 Version 1.1.0
+- 2017-08-03 **Version 1.1.0**
 - 2017-08-03 Fixed move anims referencing particle archetype rather than particle instance.
 - 2017-08-02 Fixed animation bug with undefined previous time triggering anims twice.
 - 2017-08-02 Permanent particle persisting working.
@@ -34,4 +34,4 @@
 - 2017-07-14 Settings cached option (bool) added - defaults to use cached
 - 2017-07-14 Canvasser Init now grabs previous x,y mouse position for loadInto
 - 2017-07-14 loadInto now stops the loop - not sure if 100% fixed but seems okay
-- 2016-08-18 Canvasser v 0.4.0
+- 2016-08-18 **Version 0.4.0**
