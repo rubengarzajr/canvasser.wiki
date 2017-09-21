@@ -34,3 +34,4 @@
 - 2017-07-14 Settings cached option (bool) added - defaults to use cached
 - 2017-07-14 Canvasser Init now grabs previous x,y mouse position for loadInto
 - 2017-07-14 loadInto now stops the loop - not sure if 100% fixed but seems okay
+- 2016-08-18 Canvasser v 0.4.0
