@@ -1,5 +1,7 @@
 ## Changelog:
 
+- 2017-09-21 Removed old samples.  Moved authoring page to index.html.
+- 2017-09-21 Authoring windows now generated through code.
 - 2017-09-19 Object Copy now appends a number to the copy if a copy already exists.
 - 2017-09-19 Re-skinned Authoring interface.
 - 2017-09-11 Added simple constraint system.
