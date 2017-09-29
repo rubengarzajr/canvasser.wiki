@@ -1,5 +1,6 @@
 ## Changelog:
 
+- 2017-09-29 Fixed missing anim name from play animation command.
 - 2017-09-29 Added themes.
 - 2017-09-29 Save and load of JSON.  Separate images from JSON and save to image folder.
 - 2017-09-26 Added image import.
