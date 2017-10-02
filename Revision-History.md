@@ -1,5 +1,7 @@
 ## Changelog:
 
+- 2017-10-02 CSS fix for tall images in Image window.
+- 2017-10-02 Generate HTML test file on save. 
 - 2017-09-29 Fixed missing anim name from play animation command.
 - 2017-09-29 Added themes.
 - 2017-09-29 Save and load of JSON.  Separate images from JSON and save to image folder.
